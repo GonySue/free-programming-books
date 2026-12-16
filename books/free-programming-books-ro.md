@@ -4,6 +4,7 @@
 * [C](#c)
 * [HTML and CSS](#html-and-css)
 * [Javascript](#javascript)
+* [LINUX](#linux)
 * [MySQL](#mysql)
 * [PHP](#php)
 * [Scratch](#scratch)
@@ -24,6 +25,16 @@
 * [HTML](http://tutorialehtml.com/ro/introducere-in-html/)
 
 
+### Javascript
+
+* [Curs si Tutoriale JavaScript](https://web.archive.org/web/20250709224607/https://marplo.net/javascript) *( :card_file_box: archived)*
+
+
+### LINUX
+
+* [Utilizarea Sistemelor de Operare - USO](https://github.com/systems-cs-pub-ro/carte-uso/releases/tag/uso-ed1-2021) - Răzvan Deaconescu, Răzvan Rughiniș, Mihai Carabaș, Alexandru Radovici
+
+
 ### MySQL
 
 * [MySQL](http://profs.info.uaic.ro/~busaco/teach/courses/net/docs/mysql-ro.pdf) (PDF)
@@ -31,14 +42,9 @@
 
 ### PHP
 
-* [PHP](http://php.punctsivirgula.ro)
+* [PHP](https://web.archive.org/web/20260906083226/http://php.punctsivirgula.ro) *( :card_file_box: archived)*
 
 
 ### Scratch
 
 * [Informatica Creativa](http://scratched.gse.harvard.edu/resources/informatica-creativa-0)
-
-
-### Javascript
-
-* [Curs si Tutoriale JavaScript](https://marplo.net/javascript)
